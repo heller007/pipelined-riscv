@@ -1,0 +1,39 @@
+# Quartus build / compile artifacts
+db/
+incremental_db/
+output_files/
+qdb/
+.qsys_edit/
+greybox_tmp/
+*.qws
+*.rpt
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jdi
+*.sld
+*.done
+c5_pin_model_dump.txt
+PLLJ_PLLSPE_INFO.txt
+
+# Simulation artifacts (ModelSim / Questa)
+simulation/
+transcript
+vsim.wlf
+work/
+*.vstf
+*.wlf
+modelsim.ini
+
+# Local build output (Icarus, VCD dumps)
+build/
+*.vvp
+*.vcd
+
+# Editor / tool backups
+*.bak
+*.bak[0-9]
+*.bak[0-9][0-9]
+*~
